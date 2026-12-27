@@ -1,0 +1,28 @@
+{
+  "handle": "quiet-harbor-perps-yc2x",
+  "order": {
+    "client_order_id": "mf1:5ktof2cx5ixfphlllhml5zgct4fvokfcyjg6yyn4",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "qty": "0.0001",
+    "type": "limit",
+    "limit_price": "1",
+    "time_in_force": "gtc",
+    "extended_hours": false
+  },
+  "receipt": {
+    "agent_id": "agt_3cojsrhmjdmqasfoldbceirs2i",
+    "body_hash": "53675e27d1cda7b8ca7f080c364c38f876de31947c16042974ab3a432bbaaa81",
+    "client_order_id": "mf1:5ktof2cx5ixfphlllhml5zgct4fvokfcyjg6yyn4",
+    "commitment": "326277c68f608df9d486de6661aeeee1fe4fae7ecdecef56fd924d98cb8490e2",
+    "event_seq": 1775168,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_udw5wagebaplp4iyodwfemzcmy",
+    "seq": 1,
+    "server_time": "2026-12-27T07:23:49.648121Z",
+    "signature": "hh0h4is3PSxy0Ux2hOAbd8MI7TDRuT6HTwwXMznavDQe0saCJ91J/X7aI6wKURcy8rTodS0UfKT1LBjFWlflBg==",
+    "version": 1
+  }
+}
